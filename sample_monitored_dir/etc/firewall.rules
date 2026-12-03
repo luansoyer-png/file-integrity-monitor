@@ -1,0 +1,3 @@
+# Fictitious firewall policy for FIM demo
+default_inbound = DENY
+allow_tcp = 443
